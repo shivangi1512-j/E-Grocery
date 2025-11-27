@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+
+        .navbar {
+            background-color: rgb(234, 230, 230);
+            height: 13em;
+            margin-left: 1em;
+            margin-right: 0.5em;
+            border-radius: 0px 0px 7px 7px;
+            position: relative;
+            font-family: Arial, Helvetica, sans-serif;
+            width: 98.5%;
+            margin-top: 1em;
+        }
+
+        .navbar h2 {
+            position: absolute;
+            margin-top: 1.5em;
+            margin-left: 1.5em;
+
+        }
+
+        .navbar p {
+            position: absolute;
+            margin-top: 4.5em;
+            margin-left: 2.2em;
+            color: rgba(106, 104, 104, 0.7);
+        }
+
+        .navbar input {
+            position: absolute;
+            margin-top: 7.5em;
+            margin-left: 2.8em;
+            width: 28em;
+            height: 3em;
+            border-radius: 1em;
+            border: 1px solid black;
+            position: relative;
+        }
+
+        .navbar input::placeholder {
+            font-size: 15px;
+            padding-left: 1em;
+        }
+
+        .navbar img {
+            margin-top: -6em;
+            margin-left: 60em;
+        }
+
+        .heading-contact {
+            margin-top: 2em;
+            display: flex;
+            margin-left: 1.5em;
+        }
+
+        .heading-contact select {
+            width: 8%;
+            height: 2.5em;
+            border-radius: 6px;
+            border: 1px solid #333;
+            color: black;
+            font-family: Arial, sans-serif;
+            position: absolute;
+            top: 33.5%;
+            margin-left: 91em;
+            background-color: transparent;
+        }
+
+        .select-container select {
+            width: 9.5%;
+        }
+
+        .flex-contact {
+            display: flex;
+        }
+
+        .box-container {
+            width: 22em;
+            height: 27em;
+            border: 1px solid black;
+            margin-top: 3em;
+            margin-left: 1.5em;
+            border-radius: 5px;
+        }
+
+        .box-container button {
+            width: 20%;
+            background-color: red;
+            color: white;
+            border: 1px solid red;
+            border-radius: 5px;
+            margin-left: 1em;
+            margin-top: 1em;
+            display: block;
+        }
+
+        .box-container input {
+            background-color: green;
+            width: 19%;
+            border-radius: 5px;
+            margin-left: 1em;
+            margin-top: 0.5em;
+            border: 1px solid green;
+        }
+
+        .box-container input::placeholder {
+            color: white;
+            padding-left: 1.6em;
+        }
+
+        .box-container img {
+            width: 45%;
+            display: block;
+            margin-top: 0.5em;
+            margin-left: 6em;
+        }
+
+        .box-container p {
+            margin-top: 2.5em;
+            margin-left: 1em;
+        }
+
+        .box-container h4 {
+            margin-left: 1em;
+        }
+
+        .flex-image {
+            display: flex;
+            margin-left: -5.7em;
+        }
+
+        .flex-image img {
+            width: 11em;
+        }
+
+        .button-flex-container {
+            display: flex;
+        }
+
+        .button-flex-container p {
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="navbar">
+        <h2>E-Grocery Super Market</h2>
+        <p>Whatever the occasion, we've got you covered.</p>
+        <input type="tetx" placeholder="Search E-Grocery Super Market" />
+        <img src="cart.png" />
+    </div>
+
+    <div class="heading-contact">
+        <h4>26 products found</h4>
+        <select>
+            <option>30</option>
+            <option>31</option>
+            <option>32</option>
+        </select>
+
+        <div class="select-container">
+            <select>
+                <option>Sort by: Featured</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="flex-contact">
+        <div class="box-container">
+            <button>Sale</button>
+            <input type="text" placeholder="10%" />
+            <img src="https://www.bbassets.com/media/uploads/p/xl/401772_2-haldirams-bhujia-sev.jpg" />
+            <p>Snacks & Munchina</p>
+            <h4>Haldram's Sev Bhuja</h4>
+            <div class="flex-image">
+                <img src="star5.png" />
+            </div>
+            <div class="button-flex-container">
+                <p>$21.6 <s>$24</s></p>
+                <button
+                    style="background-color: green;border: green;width: 5em;height: 3em;border-radius: 3px;margin-left: 13em;margin-top: 2em;">+
+                    ADD</button>
+            </div>
+        </div>
+
+        <div class="box-container">
+            <img src="biscuit.png" style="margin-top: 3.5em;" />
+            <p>bakery & biscutis</p>
+            <h4>Nutrichoice Digestive</h4>
+            <div class="flex-image">
+                <img src="star5.png" />
+            </div>
+            <div class="button-flex-container">
+                <p>$24 <s>$24</s></p>
+                <button
+                    style="background-color: green;border: green;width: 5em;height: 3em;border-radius: 3px;margin-left: 13em;margin-top: 2.6em;">+
+                    ADD</button>
+            </div>
+        </div>
+
+        <div class="box-container">
+            <button style="width: 31%;">buy 1 get 1 free</button>
+            <img src="https://rukminim2.flixcart.com/image/480/480/krkyt8w0/chocolate/s/s/2/200-5-star-bites-200-gram-1-cadbury-original-imag5ch2m7umf2yv.jpeg?q=90 "
+                style="width: 40%; height: 11em;" />
+            <p>bakery & biscutis</p>
+            <h4>Cadbury Star chocolate</h4>
+            <div class="flex-image">
+                <img src="star5.png" />
+            </div>
+            <div class="button-flex-container">
+                <p>$35 <s>$35</s></p>
+                <button
+                    style="background-color: green;border: green;width: 5em;height: 3em;border-radius: 3px;margin-left: 13em;margin-top: 2.6em;">+
+                    ADD</button>
+            </div>
+        </div>
+
+        <div class="box-container">
+            <button>Sale</button>
+            <input type="text" placeholder="40%" />
+            <img src="https://m.media-amazon.com/images/I/711vAJ8fWlL._AC_UF894,1000_QL80_.jpg"
+                style="width: 30%;margin-left: 8em;" />
+            <p>Snacks & Munchina</p>
+            <h4>Onion Flavour Potato</h4>
+            <div class="flex-image">
+                <img src="star5.png" />
+            </div>
+            <div class="button-flex-container">
+                <p>$3 <s>$5</s></p>
+                <button
+                    style="background-color: green;border: green;width: 5em;height: 3em;border-radius: 3px;margin-left: 13em;margin-top: 2.7em;">+
+                    ADD</button>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="flex-contact" style="margin-bottom: 2em;">
+        <div class="box-container">
+            <input type="text" placeholder="35%" />
+            <img src="https://m.media-amazon.com/images/I/615Qx1LqYCL.jpg" style=" height:11em;width: 10em;" />
+            <p>Indain food</p>
+            <h4>Satted Instant Popcorn</h4>
+            <div class="flex-image">
+                <img src="star5.png" />
+            </div>
+            <div class="button-flex-container">
+                <p>$11.7 <s>$18</s></p>
+                <button
+                    style="background-color: green;border: green;width: 5em;height: 3em;border-radius: 3px;margin-left: 13em;margin-top: 2.6em;">+
+                    ADD</button>
+            </div>
+        </div>
+
+
+        <div class="box-container">
+            <button style="width: 31%;">buy 1 get 1 free</button>
+            <img src="https://rukminim2.flixcart.com/image/480/480/krkyt8w0/chocolate/s/s/2/200-5-star-bites-200-gram-1-cadbury-original-imag5ch2m7umf2yv.jpeg?q=90 "
+                style="width: 40%; height: 11em;" />
+            <p>bakery & biscutis</p>
+            <h4>Cadbury Star chocolate</h4>
+            <div class="flex-image">
+                <img src="star5.png" />
+            </div>
+            <div class="button-flex-container">
+                <p>$35 <s>$35</s></p>
+                <button
+                    style="background-color: green;border: green;width: 5em;height: 3em;border-radius: 3px;margin-left: 13em;margin-top: 2em;">+
+                    ADD</button>
+            </div>
+        </div>
+
+        <div class="box-container">
+            <button>Sale</button>
+            <input type="text" placeholder="10%" />
+            <img src="https://www.bbassets.com/media/uploads/p/xl/401772_2-haldirams-bhujia-sev.jpg" />
+            <p>Snacks & Munchina</p>
+            <h4>Haldram's Sev Bhuja</h4>
+            <div class="flex-image">
+                <img src="star5.png" />
+            </div>
+            <div class="button-flex-container">
+                <p>$21.6 <s>$24</s></p>
+                <button
+                    style="background-color: green;border: green;width: 5em;height: 3em;border-radius: 3px;margin-left: 13em;margin-top: 2em;">+
+                    ADD</button>
+            </div>
+        </div>
+
+        <div class="box-container">
+            <input type="text" placeholder="40%" />
+            <img src="https://d1sl07a7h3d3fr.cloudfront.net/common/master/epigamia_blueberry_greek_yogurt_400gm.jpg"
+               style="height: 11.5em;" />
+            <p>Dairy, Bread & Egga</p>
+            <h4>Blueberry Greek Yogurt</h4>
+            <div class="flex-image">
+                <img src="star5.png" />
+            </div>
+            <div class="button-flex-container">
+                <p>$14.4 <s>$24</s></p>
+                <button
+                    style="background-color: green;border: green;width: 5em;height: 3em;border-radius: 3px;margin-left: 13em;margin-top: 2.3em;">+
+                    ADD</button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
